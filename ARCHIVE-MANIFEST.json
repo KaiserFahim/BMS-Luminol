@@ -1,0 +1,10 @@
+{
+  "name": "Luminol",
+  "repo": "BMS-Luminol",
+  "live": false,
+  "artifact": null,
+  "source_root": "G:\\Github Repos\\Luminol",
+  "upstream_remote": "https://github.com/LuminolCustomArchive/Luminol.git",
+  "source_files": [],
+  "scope": "Local Minecraft fork/build source snapshot; upstream licenses retained; no rebuild performed"
+}
